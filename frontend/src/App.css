@@ -1,0 +1,96 @@
+.app {
+  display: grid;
+  grid-template-columns: 360px 1fr;
+  height: 100vh;
+}
+
+.sidebar {
+  padding: 1.25rem;
+  border-right: 1px solid #e4e4e4;
+  background: #fff;
+  overflow-y: auto;
+}
+
+.sidebar h1 {
+  font-size: 1.25rem;
+  margin-bottom: 0.25rem;
+}
+
+.sidebar p.tagline {
+  font-size: 0.85rem;
+  color: #666;
+  margin-bottom: 1.5rem;
+}
+
+.sidebar .field {
+  margin-bottom: 0.75rem;
+}
+
+.sidebar label {
+  display: block;
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: #555;
+  margin-bottom: 0.25rem;
+}
+
+.sidebar input {
+  width: 100%;
+  padding: 0.5rem 0.6rem;
+  border: 1px solid #d4d4d4;
+  border-radius: 4px;
+  font: inherit;
+}
+
+.sidebar button {
+  width: 100%;
+  padding: 0.6rem 0.8rem;
+  border: none;
+  background: #1a1a1a;
+  color: #fff;
+  border-radius: 4px;
+  font-weight: 600;
+  margin-top: 0.5rem;
+}
+
+.sidebar button:disabled {
+  background: #888;
+}
+
+.sidebar .segments {
+  margin-top: 1.5rem;
+}
+
+.sidebar .segment {
+  padding: 0.6rem 0.75rem;
+  border: 1px solid #e4e4e4;
+  border-radius: 4px;
+  margin-bottom: 0.5rem;
+  font-size: 0.85rem;
+}
+
+.sidebar .segment .mode {
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  font-size: 0.7rem;
+  color: #888;
+}
+
+.sidebar .segment .cost {
+  float: right;
+  font-variant-numeric: tabular-nums;
+}
+
+.sidebar .total {
+  margin-top: 1rem;
+  padding-top: 0.75rem;
+  border-top: 2px solid #1a1a1a;
+  font-weight: 700;
+}
+
+.map-wrap {
+  position: relative;
+}

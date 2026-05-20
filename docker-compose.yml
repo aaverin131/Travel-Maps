@@ -1,0 +1,29 @@
+services:
+  postgres:
+    image: postgis/postgis:16-3.4
+    container_name: travelmaps-postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: travelmaps
+      POSTGRES_PASSWORD: devpassword
+      POSTGRES_DB: travelmaps
+    ports:
+      - "5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U travelmaps -d travelmaps"]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+
+  # Redis is for caching Amadeus quotes.
+  # redis:
+  #   image: redis:7-alpine
+  #   container_name: travelmaps-redis
+  #   restart: unless-stopped
+  #   ports:
+  #     - "6379:6379"
+
+volumes:
+  pgdata:
