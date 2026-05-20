@@ -4,7 +4,7 @@ A multimodal trip planner. Compose a single itinerary that spans flights, ground
 
 Pick an origin and a destination, and Travel Maps produces an ordered set of segments: the surface leg to your departure airport, the flight itself, and the onward transit to your final stop. Edit any segment, add stops or stays in between, and watch the running cost update live.
 
-**Planned home:** `app.alexanderaverin.dev`
+**Planned home:** `app.alexanderaverin.dev/Travel-Maps`
 
 ## Stack
 
